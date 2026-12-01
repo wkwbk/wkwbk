@@ -77,7 +77,7 @@
 ## 📊 [WakaTime](https://wakatime.com/@wkwbk)
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-185%20hrs%2034%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-197%20hrs%203%20mins-blue?style=flat)
 
 **I'm an Early 🐤** 
 
@@ -106,45 +106,45 @@ Sunday                   801 commits         ████░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Vue                      15 hrs 51 mins      █████████░░░░░░░░░░░░░░░░   36.30 % 
-JavaScript               9 hrs 11 mins       █████░░░░░░░░░░░░░░░░░░░░   21.06 % 
-TypeScript               6 hrs 42 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.38 % 
-JSON                     3 hrs 55 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.00 % 
-YAML                     1 hr 37 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.71 % 
+Vue                      19 hrs 2 mins       ██████████░░░░░░░░░░░░░░░   40.06 % 
+TypeScript               7 hrs 29 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.76 % 
+JavaScript               6 hrs 34 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.83 % 
+JSON                     4 hrs 30 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.47 % 
+Go                       2 hrs 35 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.46 % 
 
 🔥 Editors: 
-Antigravity IDE          24 hrs 18 mins      ██████████████░░░░░░░░░░░   55.66 % 
-Antigravity Desktop      19 hrs 21 mins      ███████████░░░░░░░░░░░░░░   44.34 % 
+Antigravity IDE          28 hrs 24 mins      ███████████████░░░░░░░░░░   59.77 % 
+Antigravity Desktop      19 hrs 7 mins       ██████████░░░░░░░░░░░░░░░   40.23 % 
 
 💻 Operating System: 
-Windows                  43 hrs 39 mins      █████████████████████████   100.00 % 
+Windows                  47 hrs 31 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 42 hrs 21 mins (97.01%)
+⏱ AI Coding Time: 45 hrs 48 mins (96.36%)
 
-✍️ 0 lines written by AI, 1,257 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 2,332 lines written by hand (0.0% AI-written)
 
-🔤 6,057,595 Input Tokens, 395,733 Output Tokens
+🔤 6,773,988 Input Tokens, 454,716 Output Tokens
 
-💵 $21.57 Estimated AI Cost This Week
+💵 $24.72 Estimated AI Cost This Week
 
-🧠 83 AI Sessions, 650 AI Prompts
+🧠 91 AI Sessions, 653 AI Prompts
 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Opus                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 251 characters per prompt
-🔁 Iterative Prompter — average 8 prompts per session
+📝 Concise Prompter — average 323 characters per prompt
+🔁 Iterative Prompter — average 7 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 30/11/2026 03:01:21 UTC
+ Last Updated on 01/12/2026 10:16:55 UTC
 <!--END_SECTION:waka-->
 
 </td></tr>
