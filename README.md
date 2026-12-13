@@ -106,45 +106,45 @@ Sunday                   835 commits         ████░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Vue                      4 hrs 14 mins       █████████░░░░░░░░░░░░░░░░   37.81 % 
-Go                       3 hrs 19 mins       ███████░░░░░░░░░░░░░░░░░░   29.56 % 
-TypeScript               2 hrs 10 mins       █████░░░░░░░░░░░░░░░░░░░░   19.32 % 
-CSS                      28 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.26 % 
-HTML                     24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.66 % 
+Vue                      3 hrs 52 mins       ███████████░░░░░░░░░░░░░░   45.46 % 
+Go                       2 hrs 18 mins       ███████░░░░░░░░░░░░░░░░░░   27.10 % 
+TypeScript               57 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.29 % 
+HTML                     24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.82 % 
+CSS                      21 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.26 % 
 
 🔥 Editors: 
-Antigravity IDE          7 hrs 28 mins       █████████████████░░░░░░░░   66.57 % 
-Antigravity Desktop      3 hrs 34 mins       ████████░░░░░░░░░░░░░░░░░   31.88 % 
-IntelliJ IDEA            10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.55 % 
+Antigravity IDE          6 hrs 26 mins       ███████████████████░░░░░░   75.35 % 
+Antigravity Desktop      1 hr 55 mins        ██████░░░░░░░░░░░░░░░░░░░   22.60 % 
+IntelliJ IDEA            10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.04 % 
 
 💻 Operating System: 
-Windows                  11 hrs 13 mins      █████████████████████████   100.00 % 
+Windows                  8 hrs 32 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 6 hrs 15 mins (55.8%)
+⏱ AI Coding Time: 3 hrs 34 mins (41.91%)
 
 ✍️ 0 lines written by AI, 496 lines written by hand (0.0% AI-written)
 
-🔤 357,070 Input Tokens, 24,152 Output Tokens
+🔤 249,636 Input Tokens, 14,232 Output Tokens
 
-💵 $2.50 Estimated AI Cost This Week
+💵 $2.03 Estimated AI Cost This Week
 
-🧠 13 AI Sessions, 86 AI Prompts
+🧠 9 AI Sessions, 52 AI Prompts
 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 84 characters per prompt
-🔁 Iterative Prompter — average 7 prompts per session
+📝 Concise Prompter — average 116 characters per prompt
+🔁 Iterative Prompter — average 6 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 12/12/2026 11:35:04 UTC
+ Last Updated on 13/12/2026 09:20:43 UTC
 <!--END_SECTION:waka-->
 
 </td></tr>
