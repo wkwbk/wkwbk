@@ -82,21 +82,21 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                1748 commits        █████████░░░░░░░░░░░░░░░░   36.01 % 
-🌆 Daytime                1425 commits        ███████░░░░░░░░░░░░░░░░░░   29.36 % 
-🌃 Evening                1416 commits        ███████░░░░░░░░░░░░░░░░░░   29.17 % 
-🌙 Night                  265 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.46 % 
+🌞 Morning                1756 commits        █████████░░░░░░░░░░░░░░░░   35.87 % 
+🌆 Daytime                1446 commits        ███████░░░░░░░░░░░░░░░░░░   29.54 % 
+🌃 Evening                1426 commits        ███████░░░░░░░░░░░░░░░░░░   29.13 % 
+🌙 Night                  267 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.45 % 
 ```
 📅 **I'm Most Productive on Sunday** 
 
 ```text
-Monday                   701 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.44 % 
-Tuesday                  700 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.42 % 
-Wednesday                633 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.04 % 
-Thursday                 639 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.16 % 
-Friday                   632 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.02 % 
-Saturday                 714 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.71 % 
-Sunday                   835 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.20 % 
+Monday                   732 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.95 % 
+Tuesday                  700 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.30 % 
+Wednesday                633 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.93 % 
+Thursday                 639 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.05 % 
+Friday                   632 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.91 % 
+Saturday                 714 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.59 % 
+Sunday                   845 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.26 % 
 ```
 
 
@@ -106,45 +106,29 @@ Sunday                   835 commits         ████░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Vue                      3 hrs 52 mins       ███████████░░░░░░░░░░░░░░   45.46 % 
-Go                       2 hrs 18 mins       ███████░░░░░░░░░░░░░░░░░░   27.10 % 
-TypeScript               57 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.29 % 
-HTML                     24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.82 % 
-CSS                      21 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.26 % 
+Vue                      2 hrs 39 mins       ██████████░░░░░░░░░░░░░░░   38.80 % 
+Markdown                 1 hr 16 mins        █████░░░░░░░░░░░░░░░░░░░░   18.66 % 
+Go                       1 hr 10 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.24 % 
+TypeScript               47 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.67 % 
+CSS                      18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.48 % 
 
 🔥 Editors: 
-Antigravity IDE          6 hrs 26 mins       ███████████████████░░░░░░   75.35 % 
-Antigravity Desktop      1 hr 55 mins        ██████░░░░░░░░░░░░░░░░░░░   22.60 % 
-IntelliJ IDEA            10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.04 % 
+Antigravity IDE          6 hrs 38 mins       ████████████████████████░   97.27 % 
+IntelliJ IDEA            10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.55 % 
+Antigravity Desktop      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.17 % 
 
 💻 Operating System: 
-Windows                  8 hrs 32 mins       █████████████████████████   100.00 % 
+Windows                  6 hrs 49 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 34 mins (41.91%)
-
-✍️ 0 lines written by AI, 496 lines written by hand (0.0% AI-written)
-
-🔤 249,636 Input Tokens, 14,232 Output Tokens
-
-💵 $2.03 Estimated AI Cost This Week
-
-🧠 9 AI Sessions, 52 AI Prompts
-
-Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-
-🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 116 characters per prompt
-🔁 Iterative Prompter — average 6 prompts per session
-🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 
- Last Updated on 13/12/2026 09:20:43 UTC
+ Last Updated on 14/12/2026 09:45:36 UTC
 <!--END_SECTION:waka-->
 
 </td></tr>
