@@ -82,21 +82,21 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                1756 commits        █████████░░░░░░░░░░░░░░░░   35.70 % 
-🌆 Daytime                1451 commits        ███████░░░░░░░░░░░░░░░░░░   29.50 % 
-🌃 Evening                1445 commits        ███████░░░░░░░░░░░░░░░░░░   29.38 % 
-🌙 Night                  267 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.43 % 
+🌞 Morning                1756 commits        █████████░░░░░░░░░░░░░░░░   35.68 % 
+🌆 Daytime                1451 commits        ███████░░░░░░░░░░░░░░░░░░   29.49 % 
+🌃 Evening                1445 commits        ███████░░░░░░░░░░░░░░░░░░   29.36 % 
+🌙 Night                  269 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.47 % 
 ```
 📅 **I'm Most Productive on Sunday** 
 
 ```text
 Monday                   742 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.08 % 
-Tuesday                  714 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.52 % 
-Wednesday                633 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.87 % 
+Tuesday                  714 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.51 % 
+Wednesday                635 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.90 % 
 Thursday                 639 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.99 % 
-Friday                   632 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.85 % 
-Saturday                 714 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.52 % 
-Sunday                   845 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.18 % 
+Friday                   632 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.84 % 
+Saturday                 714 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.51 % 
+Sunday                   845 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.17 % 
 ```
 
 
@@ -106,19 +106,18 @@ Sunday                   845 commits         ████░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Vue                      3 hrs 20 mins       █████████░░░░░░░░░░░░░░░░   36.25 % 
-Go                       2 hrs 8 mins        ██████░░░░░░░░░░░░░░░░░░░   23.31 % 
-TypeScript               1 hr 28 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.04 % 
-Markdown                 1 hr 16 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.85 % 
-CSS                      20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.75 % 
+Vue                      3 hrs 25 mins       ██████████░░░░░░░░░░░░░░░   39.18 % 
+Go                       1 hr 45 mins        █████░░░░░░░░░░░░░░░░░░░░   20.09 % 
+TypeScript               1 hr 37 mins        █████░░░░░░░░░░░░░░░░░░░░   18.55 % 
+Markdown                 1 hr 12 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.81 % 
+CSS                      19 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.73 % 
 
 🔥 Editors: 
-Antigravity IDE          9 hrs 1 min         ████████████████████████░   97.98 % 
-IntelliJ IDEA            10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.90 % 
+Antigravity IDE          8 hrs 44 mins       █████████████████████████   99.87 % 
 Antigravity Desktop      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.13 % 
 
 💻 Operating System: 
-Windows                  9 hrs 12 mins       █████████████████████████   100.00 % 
+Windows                  8 hrs 45 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -128,7 +127,7 @@ No AI Coding Activity Tracked This Week
 ```
 
 
- Last Updated on 15/12/2026 15:50:30 UTC
+ Last Updated on 16/12/2026 09:40:50 UTC
 <!--END_SECTION:waka-->
 
 </td></tr>
